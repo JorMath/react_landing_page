@@ -1,0 +1,23 @@
+.about {
+  text-align: center;
+  padding: 2rem 0;
+  max-width: 600px;
+  margin: 0 auto;
+  animation: fadeInUp 1s;
+}
+
+.about p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

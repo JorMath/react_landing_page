@@ -1,0 +1,22 @@
+.header {
+  text-align: center;
+  padding: 4rem 0;
+}
+
+.header h1 {
+  font-size: 4rem;
+  color: var(--primary-yellow);
+  margin: 0;
+  animation: fadeInDown 1s;
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
